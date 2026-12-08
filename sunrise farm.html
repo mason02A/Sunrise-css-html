@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunrise Farms</title>
+    <link rel="stylesheet" href="sunrise.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🌱 Sunrise Farms</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#video">Videos</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <div>
+                <p class="tagline">FRESH • NATURAL • LOCAL</p>
+                <h2>Good Food Begins With Good Farming</h2>
+                <p>
+                    We grow fresh crops and raise healthy animals
+                    to provide quality farm products to our community.
+                </p>
+                <a href="#products" class="button">Explore Products</a>
+            </div>
+
+            <img
+                src="sunrise-over-farm-stockcake.jpg"
+                alt="Green agricultural fields">
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2>Growing With Nature</h2>
+            <p>
+                Sunrise Farms is committed to responsible farming,
+                healthy crops, and quality products for every customer.
+            </p>
+
+            <h3>Our Farming Activities</h3>
+            <ol>
+                <li>Land preparation and planting</li>
+                <li>Crop watering and management</li>
+                <li>Livestock rearing</li>
+                <li>Harvesting farm produce</li>
+            </ol>
+        </section>
+
+        <!-- Products Section -->
+        <section id="products" class="products">
+            <h2>Our Farm Products</h2>
+            <p>Fresh from our farm to your table.</p>
+
+            <div class="product-container">
+                <article class="product-card">
+                    <div class="product-icon">🥬</div>
+                    <img src="veges.webp" alt="vegetables" height="200" width="200">
+                    <h3>Vegetables</h3>
+                    <p>Fresh and nutritious vegetables.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-icon">🌽</div>
+                    <img src="cashcrop.webp" alt="maize" height="200" width="200">
+                    <h3>Farm Crops</h3>
+                    <p>Quality maize, beans, and grains.</p>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-icon">🥚</div>
+                    <img src="Eggs.webp" alt="eggs" height="200" width="200">
+                    <h3>Fresh Eggs</h3>
+                    <p>Fresh eggs from our poultry farm.</p>
+                </article>
+            </div>
+
+            <h3>Why Choose Us?</h3>
+            <ul>
+                <li>Quality farm produce</li>
+                <li>Responsible farming methods</li>
+                <li>Friendly customer service</li>
+            </ul>
+        </section>
+
+        <!-- YouTube Video Section -->
+        <section id="video" class="video-section">
+            <h2>Discover Modern Farming</h2>
+            <p>Watch and learn more about agricultural practices.</p>
+
+            <div class="video-container">
+               <iframe width="560" height="315" src="https://www.youtube.com/embed/uLpvOyYFVLY?si=ClwltWwSNoaRwucv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <p>Interested in our products? Send us a message.</p>
+
+            <form action="#" method="post">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="product">Product of Interest:</label>
+                <select id="product" name="product">
+                    <option value="vegetables">Vegetables</option>
+                    <option value="crops">Farm Crops</option>
+                    <option value="eggs">Fresh Eggs</option>
+                </select>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="4"
+                          placeholder="Write your message"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+    </main>
+</body>
+</html>
